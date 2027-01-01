@@ -1,0 +1,7 @@
+name: quota-board
+version: "1.0.0"
+description: What is left of every AI account Hermes knows, with reset times, in a side pane. Desktop bars on the same computer can show it, too.
+author: 6monthpeek
+license: MIT
+homepage: https://github.com/6monthpeek/hermes-quota-board
+requires_hermes: ">=1.1.2"
